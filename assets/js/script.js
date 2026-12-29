@@ -15,7 +15,10 @@
     'assets/img/gallery/f3122044.jpg',
     'assets/img/gallery/3161eebb.jpg',
     'assets/img/gallery/dsc07121.jpg',
-    'assets/img/gallery/2e32c588.jpg'
+    'assets/img/gallery/2e32c588.jpg',
+    'assets/img/gallery/color-grading.jpg',
+    'assets/img/gallery/street-treats-haende.jpg',
+    'assets/img/gallery/street-treats-becher.jpg'
   ];
   var heroVideoClips = [
     'assets/video/bg/bg-static.mp4',
@@ -24,7 +27,9 @@
     'assets/video/bg/bg-showreel.mp4',
     'assets/video/bg/bg-reelalt.mp4',
     'assets/video/bg/bg-timeline.mp4',
-    'assets/video/bg/bg-documentary.mp4'
+    'assets/video/bg/bg-documentary.mp4',
+    'assets/video/bg/bg-street-treats.mp4',
+    'assets/video/bg/bg-sanfluence.mp4'
   ];
   var heroBg = document.getElementById('heroBg');
   if (heroBg) {
